@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.import_linter_cache/
+.mypy_cache/
+.pyright/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+*.local
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Local Runtime, Databases & Generated Artifacts
+data/runtime/
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+experiments/outputs/
+
+# OS & Editor Temp Files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Local Personal Profile & Private Academic Files (kept locally, never pushed)
+*.local.md
+LogBook/
+academic/
+data/knowledge_base/*.docx
+
+# Google Drive Desktop Sync & Volatile Obsidian State
+.tmp.drivedownload/
+.tmp.driveupload/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
